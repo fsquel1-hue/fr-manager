@@ -1,0 +1,11 @@
+fr-manager/
+│
+├── docs/
+├── frontend/
+├── backend/
+├── mobile/
+├── database/
+├── design/
+├── templates/
+├── api/
+└── README.md
